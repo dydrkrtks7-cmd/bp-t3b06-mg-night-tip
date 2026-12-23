@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mapo-karaoke-bar-note.gangnam-night-zone.xyz/sitemap.xml
+
 Sitemap: https://mapo-karaoke-bar-note.gangnam-night-zone.xyz/sitemap-pages.xml
